@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+
+    <!-- fullPage.js CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.20/fullpage.min.css" />
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div id="fullpage">
+        <!-- Hero Section -->
+        <div class="section">
+            <div class="slide">
+                <div class="hero-content">
+                    <div class="glass-container">
+                        <div class="profile-container">
+                            <div class="threejs-container" id="threejs-canvas"></div>
+                            <img src="./black.jpeg"
+                                alt="Professional developer portrait with modern studio lighting and clean background"
+                                class="profile-image" />
+                        </div>
+                        <h1 class="hero-title">Parthiban</h1>
+                        <p class="hero-subtitle">Full Stack Developer | Java Delevoper</p>
+                        <div class="cta-buttons">
+                            <a href="https://www.linkedin.com/in/parthiban1711/" target="_blank"
+                                class="btn btn-primary">
+                                <i class="fas fa-envelope"></i>Hire Me
+                            </a>
+                            <a href="./Parthiban_R_Resume.pdf" download class="btn btn-secondary">
+                                <i class="fas fa-download"></i>Download Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="section">
+            <div class="slide">
+                <div class="about-content">
+                    <div class="glass-container">
+                        <div class="about-text">
+                            <h2>About Me</h2>
+                            <p>
+                                I am a B.Sc. Information Technology graduate and aspiring Java Full Stack Developer with
+                                a strong foundation in Object-Oriented Programming (OOP) and modern web technologies. I
+                                have hands-on experience building scalable and responsive web applications using Java,
+                                Spring Boot, Spring MVC, JPA (Hibernate), JDBC, and MySQL on the backend, along with
+                                HTML, CSS, and JavaScript on the frontend.
+                            </p>
+
+                            <p>
+                                I have experience developing RESTful APIs, implementing CRUD operations, managing
+                                database relationships, and following clean architecture principles and best coding
+                                practices. Passionate about continuous learning, I am eager to contribute effectively to
+                                software development teams and grow as a professional full stack developer.
+                            </p>
+
+                            <div class="cta-buttons">
+                                <a href="https://www.linkedin.com/in/parthiban1711/" target="_blank" class="btn btn-primary">Get In Touch</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section">
+            <div class="slide">
+                <div class="skills-content">
+                    <div class="glass-container">
+                        <h2 style="text-align: center; margin-bottom: 3rem; color: var(--primary);">
+                            Technical Skills <br>
+                            ****************</h2>
+                        <div class="skills-grid">
+                            <!-- <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                                <h3 class="skill-name">React.js</h3>
+                                <p class="skill-level">Advanced</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                                <h3 class="skill-name">Node.js</h3>
+                                <p class="skill-level">Advanced</p>
+                            </div> -->
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <h3 class="skill-name">Spring Boot</h3>
+                                <p class="skill-level">Intermediate</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <h3 class="skill-name">Hibernate</h3>
+                                <p class="skill-level">Intermediate</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                                <h3 class="skill-name">JavaScript</h3>
+                                <p class="skill-level">Expert</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                                <h3 class="skill-name">Python</h3>
+                                <p class="skill-level">Intermediate</p>
+                            </div>
+                            <!-- HTML Skill -->
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                                <h3 class="skill-name">HTML</h3>
+                                <p class="skill-level">Expert</p>
+                            </div>
+
+                            <!-- MySQL Skill -->
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                                <h3 class="skill-name">MySQL</h3>
+                                <p class="skill-level">Expert</p>
+                            </div>
+
+                            <!-- Django Skill -->
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                                <!-- Django doesn’t have its own FA icon, so Python is commonly used -->
+                                <h3 class="skill-name">Django</h3>
+                                <p class="skill-level">Intermediate</p>
+                            </div>
+
+                            <!-- Java Skill -->
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                                <h3 class="skill-name">Java</h3>
+                                <p class="skill-level">Expert</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                                <h3 class="skill-name">CSS3</h3>
+                                <p class="skill-level">Expert</p>
+                            </div>
+                            <div class="skill-card animate-on-scroll">
+                                <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                                <h3 class="skill-name">Bootstrap</h3>
+                                <p class="skill-level">Intermediate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section 1 row -->
+        <div class="section">
+            <div class="slide">
+                <div class="projects-content">
+                    <div class="glass-container">
+                        <h2 style="text-align: center; margin-bottom: 3rem; color: var(--primary);">Featured Projects
+                        </h2>
+                        <div class="projects-grid">
+                            <div class="project-card animate-on-scroll">
+                                <img src="./ShoppingCart.png"
+                                    alt="Modern e-commerce dashboard interface with analytics charts and clean user interface design"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">E-Commerce CartPage</h3>
+                                    <p class="project-description">
+                                        Manage your shopping cart efficiently with a user-friendly interface.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">Java Script</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>
+                                </div>
+                            </div>
+                            <div class="project-card animate-on-scroll">
+                                <img src="./weather.png"
+                                    alt="Task management application with drag and drop interface and modern design"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">Weather App</h3>
+                                    <p class="project-description">
+                                        Get accurate and up-to-date weather forecasts for any location.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">Java Script</span>
+                                    </div>
+                                                                        <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>
+                                </div>
+                            </div>
+                            <div class="project-card animate-on-scroll">
+                                <img src="./Playlist.png"
+                                    alt="Fitness tracking mobile application interface with workout statistics and progress charts"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">Music Playlist App</h3>
+                                    <p class="project-description">
+                                        Create, manage, and enjoy your personalized music playlists.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">Java Script</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section 2 row -->
+        <div class="section">
+            <div class="slide">
+                <div class="projects-content">
+                    <div class="glass-container">
+                        <h2 style="text-align: center; margin-bottom: 3rem; color: var(--primary);">Featured Java
+                            Projects
+                        </h2>
+                        <div class="projects-grid">
+                            <!-- Project 1: Image Search Engine (unchanged) -->
+
+                            <div class="project-card animate-on-scroll">
+                                <img src="./imageSearch.png"
+                                    alt="Task management application with drag and drop interface and modern design"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">imageSearch Search Engine</h3>
+                                    <p class="project-description">
+                                        Find images instantly with a fast and responsive search tool.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">Java Script</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>                                </div>
+                            </div>
+
+
+                            <!-- Project 2: Library Management System -->
+                            <div class="project-card animate-on-scroll">
+                                <img src="./employees.png"
+                                    alt="Library management system interface built using Java and MySQL"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">Employee Management System</h3>
+                                    <p class="project-description">
+                                        A Java-based application to manage employees, departments, and payroll
+                                        operations efficiently using Core Java and MySQL database.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">React</span>
+                                        <span class="tech-tag">Springboot</span>
+                                        <span class="tech-tag">MySQL</span>
+                                        <span class="tech-tag">Hibernate</span>
+                                        <span class="tech-tag">Rest API</span>
+
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>                                </div>
+                            </div>
+                            <!-- Project 3: Student Management System -->
+                            <div class="project-card animate-on-scroll">
+                                <img src="./ecommerce.webp"
+                                    alt="E-Commerce website built using Java, Spring Boot, and MySQL database"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">E-Commerce Website</h3>
+                                    <p class="project-description">
+                                        A full-stack web application that manages products, users, shopping cart, and
+                                        order processing
+                                        using Java, Spring Boot, and MySQL with RESTful APIs.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">Java</span>
+                                        <span class="tech-tag">Spring Boot</span>
+                                        <span class="tech-tag">JPA</span>
+                                        <span class="tech-tag">React</span>
+                                        <span class="tech-tag">Rest API</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Projects Section 3 row -->
+        <div class="section">
+            <div class="slide">
+                <div class="projects-content">
+                    <div class="glass-container">
+                        <h2 style="text-align: center; margin-bottom: 3rem; color: var(--primary);">
+                            Featured Java Projects
+                        </h2>
+                        <div class="projects-grid">
+
+                            <!-- Project 1: ATM Management System -->
+                            <div class="project-card animate-on-scroll">
+                                <img src="./bank.jpg" alt="Java-based ATM management system interface"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">ATM Management System</h3>
+                                    <p class="project-description">
+                                        A Java-based application that simulates real-world ATM operations like balance
+                                        inquiry, cash withdrawal, and deposit using Core Java and OOP principles.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">Core Java</span>
+                                        <span class="tech-tag">OOPs</span>
+                                        <span class="tech-tag">MySQL</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>
+                                </div>
+                            </div>
+
+                            <!-- Project 2: Library Management System -->
+                            <div class="project-card animate-on-scroll">
+                                <img src="./library.jfif"
+                                    alt="Library management system interface built using Java and MySQL"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">Library Management System</h3>
+                                    <p class="project-description">
+                                        A Java-based application to manage books, members, and issue/return operations
+                                        efficiently using Core Java and MySQL database.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">Core Java</span>
+                                        <span class="tech-tag">OOPs</span>
+                                        <span class="tech-tag">MySQL</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>
+                                </div>
+                            </div>
+                            <!-- Project 3: Hospital Management System -->
+                            <div class="project-card animate-on-scroll">
+                                <img src="./hospital.jpg"
+                                    alt="Hospital management system with patient and doctor management features"
+                                    class="project-image" />
+                                <div class="project-content">
+                                    <h3 class="project-title">Hospital Management System</h3>
+                                    <p class="project-description">
+                                        A console-based Java project that helps manage patients, doctors, and
+                                        appointments with CRUD operations, built using Core Java and database
+                                        connectivity.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="tech-tag">Core Java</span>
+                                        <span class="tech-tag">OOPs</span>
+                                        <span class="tech-tag">JDBC</span>
+                                        <span class="tech-tag">MySQL</span>
+                                    </div>
+                                    <a href="https://github.com/parthiban1716?tab=repositories" target="_blank"
+                                        class="btn btn-secondary">View Project</a>                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Articles Section -->
+        <div class="section">
+            <div class="slide">
+                <div class="articles-content">
+                    <div class="glass-container">
+                        <h2 style="text-align: center; margin-bottom: 3rem; color: var(--primary);">Featured Articles
+                        </h2>
+                        <div class="articles-grid">
+                            <div class="article-card animate-on-scroll">
+                                <img src="./article1.png"
+                                    alt="Modern web development concepts illustration with code snippets and technology icons"
+                                    class="article-image" />
+                                <div class="article-content">
+                                    <h3 class="article-title">Mini Social Media App 📱</h3>
+                                    <p class="article-excerpt">
+                                        In this section, I showcase my selected articles on web development,
+                                        programming, and modern technologies. These articles highlight my knowledge,
+                                        practical experience, and insights into building responsive websites,
+                                        interactive UIs, and full-stack applications.
+                                    </p>
+                                    <a href="https://developer.ibm.com/technologies/web-development/articles/"
+                                        class="btn btn-secondary" target="_blank">Read Article</a>
+                                </div>
+                            </div>
+                            <div class="article-card animate-on-scroll">
+                                <img src="./article2.jfif"
+                                    alt="React performance optimization techniques with charts and developer tools interface"
+                                    class="article-image" />
+                                <div class="article-content">
+                                    <h3 class="article-title">Optimizing Java-based Applications</h3>
+                                    <p class="article-excerpt">
+                                        Explore my curated articles where I dive into web development, programming
+                                        trends, and practical coding techniques. These articles reflect my passion for
+                                        building modern, efficient, and user-friendly web applications.
+                                    </p>
+                                    <a href="https://medium.com/javarevisited/10-articles-every-web-developer-should-read-2efca81d0696"
+                                        target="_blank" class="btn btn-secondary">Read Article</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="section">
+            <div class="slide">
+                <div class="contact-content">
+                    <div class="glass-container">
+                        <div class="contact-info">
+                            <h2>Let's Work Together</h2>
+                            <p>
+                                I'm always interested in new opportunities and exciting projects.
+                                Whether you have a question or just want to say hi, feel free to reach out!
+                            </p>
+                            <div class="cta-buttons" style="text-align:center; margin-top:20px;">
+                                <a href="mailto:lingamram548@gmail.com" class="btn btn-primary" <i
+                                    class="fas fa-envelope"></i> Send Email
+                                </a>
+                            </div>
+
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/parthiban1711/" class="social-link"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/Parthi1718" class="social-link"><i
+                                        class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.instagram.com/_parthi_black17_?igsh=c2phOHBkMmdweHVo"
+                                    class="social-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            </div>
+
+                            <div class="coding-profiles">
+                                <a href="https://github.com/Parthi1718" class="profile-link"><i
+                                        class="fab fa-github"></i>GitHub</a>
+                                <a href="https://codepen.io/" class="profile-link"><i
+                                        class="fab fa-codepen"></i>CodePen</a>
+                                <a href="https://leetcode.com/" class="profile-link"><i
+                                        class="fas fa-code"></i>LeetCode</a>
+                                <a href="https://www.linkedin.com/in/parthiban1711/" class="profile-link"><i
+                                        class="fab fa-linkedin-in"></i>linkedin</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fullPage.js/4.0.20/fullpage.min.js"></script>
+
+    <script>
+        // Initialize fullPage.js
+        new fullpage('#fullpage', {
+            autoScrolling: true,
+            scrollHorizontally: true,
+            navigation: true,
+            navigationPosition: 'right',
+            showActiveTooltip: true,
+            scrollingSpeed: 1000,
+            responsiveWidth: 768,
+            onLeave: function (origin, destination, direction) {
+                // Animation when leaving a section
+                gsap.to(destination.item, {
+                    opacity: 1,
+                    duration: 0.8,
+                    ease: "power2.out"
+                });
+            }
+        });
+
+        // Initialize particles.js
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 80, density: { enable: true, value_area: 800 } },
+                color: { value: "#6366f1" },
+                shape: { type: "circle" },
+                opacity: { value: 0.5, random: true },
+                size: { value: 3, random: true },
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: "#6366f1",
+                    opacity: 0.4,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: "none",
+                    random: true,
+                    straight: false,
+                    out_mode: "out",
+                    bounce: false
+                }
+            },
+            interactivity: {
+                detect_on: "canvas",
+                events: {
+                    onhover: { enable: true, mode: "grab" },
+                    onclick: { enable: true, mode: "push" },
+                    resize: true
+                }
+            },
+            retina_detect: true
+        });
+
+        // Three.js animation for profile section
+        function initThreeJS() {
+            const container = document.getElementById('threejs-canvas');
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, 1, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ alpha: true });
+
+            renderer.setSize(250, 250);
+            container.appendChild(renderer.domElement);
+
+            // Create a rotating cube with wireframe
+            const geometry = new THREE.BoxGeometry(2, 2, 2);
+            const material = new THREE.MeshBasicMaterial({
+                color: 0x6366f1,
+                wireframe: true,
+                transparent: true,
+                opacity: 0.7
+            });
+            const cube = new THREE.Mesh(geometry, material);
+            scene.add(cube);
+
+            camera.position.z = 5;
+
+            // Animation loop
+            function animate() {
+                requestAnimationFrame(animate);
+
+                cube.rotation.x += 0.01;
+                cube.rotation.y += 0.01;
+
+                renderer.render(scene, camera);
+            }
+
+            animate();
+        }
+
+        // Scroll animations
+        function initScrollAnimations() {
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            animatedElements.forEach(el => observer.observe(el));
+        }
+
+        // GSAP animations
+        function initGSAPAnimations() {
+            // Animate hero section elements
+            gsap.from('.hero-title', {
+                duration: 1,
+                y: 50,
+                opacity: 0,
+                ease: "power3.out"
+            });
+
+            gsap.from('.hero-subtitle', {
+                duration: 1,
+                y: 50,
+                opacity: 0,
+                delay: 0.3,
+                ease: "power3.out"
+            });
+
+            gsap.from('.cta-buttons', {
+                duration: 1,
+                y: 50,
+                opacity: 0,
+                delay: 0.6,
+                ease: "power3.out"
+            });
+        }
+
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function () {
+            initThreeJS();
+            initScrollAnimations();
+            initGSAPAnimations();
+        });
+
+        // Handle mobile menu (if needed in future)
+        function toggleMobileMenu() {
+            const nav = document.querySelector('nav');
+            nav.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
